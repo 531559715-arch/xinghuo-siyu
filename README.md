@@ -49,7 +49,7 @@ xinghuo-siyu/
 │   ├── scripts-breakice.md     # 破心防三层、四入口、三规矩、四禁忌
 │   ├── scripts-health.md       # 健康人群摸需求话术
 │   ├── scripts-business.md     # 创业人群摸需求话术（团队当前重点）
-│   ├── persona-interview.md    # 新人采访问卷 + 人设卡模板
+│   ├── persona-interview.md    # 个人调查采访（我是谁、故事、产品、客户、表达风格、素材）+ 人设卡模板
 │   └── product-facts.md        # 产品、价格、主体
 └── assets/
     └── customer-card.md        # 客户卡模板
@@ -77,7 +77,7 @@ xinghuo-siyu/
 
 第一件事是采访用户本人。有了用户本人的完整档案，才做下一步。之后按此顺序：
 
-1. 填人设卡（Step 1）→ 有了内容燃料
+1. 做个人调查采访，填人设卡（Step 1）→ 有了内容燃料
 2. 学发圈 + 点赞评论日课（Step 2）→ 建立存在感
 3. 学破心防 + 摸需求（Step 3）→ 开始私聊
 4. 学解抗拒（Step 4）→ 处理卡点
